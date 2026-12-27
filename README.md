@@ -53,7 +53,7 @@
 
 - [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — Gatekeeper, permissions, Safe Mode, licensing, and uninstall steps
 - [PRIVACY.md](PRIVACY.md) — Privacy policy
-- [CHANGELOG.md](PRIVACY.md) — Release history
+- [CHANGELOG.md](CHANGELOG.md) — Release history
 
 ## Support
 
